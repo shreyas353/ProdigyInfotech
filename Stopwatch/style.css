@@ -1,0 +1,55 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 60px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+#timeDisplay {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  padding: 12px 24px;
+  margin: 5px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.start { background-color: #4CAF50; color: white; }
+.pause { background-color: #FF9800; color: white; }
+.reset { background-color: #F44336; color: white; }
+.lap   { background-color: #2196F3; color: white; }
+
+.controls button:hover {
+  filter: brightness(1.1);
+}
+
+#laps {
+  margin-top: 30px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #444;
+  background-color: #1f1f1f;
+  padding: 10px;
+  border-radius: 8px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lap-item {
+  font-size: 1.1rem;
+  border-bottom: 1px solid #444;
+  padding: 6px 0;
+}
